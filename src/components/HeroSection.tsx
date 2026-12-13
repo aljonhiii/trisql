@@ -21,9 +21,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   return (
     <section
       id="home"
-      className="snap-section bg-white p-3 sm:p-4 lg:p-5 flex flex-col"
+      className="snap-section bg-[#1D1815] p-0 flex flex-col"
     >
-      <div className="relative flex-1 w-full rounded-[20px] md:rounded-[24px] overflow-hidden flex flex-col justify-between bg-[#1D1815]">
+      <div className="relative flex-1 w-full overflow-hidden flex flex-col justify-between bg-[#1D1815]">
         {/* Authentic Western Mindanao State University (WMSU) Campus Photograph */}
         <motion.img
           src="/images/wmsu-campus-hero.jpg"
